@@ -1,5 +1,11 @@
 # CivicPulse — Samadhan Radar
 
+
+
+https://github.com/user-attachments/assets/350bc8b3-5a3b-4b41-9831-ad122cd57c31
+
+
+
 A frontend-only prototype for a civic grievance operations platform. It presents the planned experience for predictive SLA-breach prevention, repeat-complaint and hotspot intelligence, and explainable escalation.
 
 ## What the prototype shows
