@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7fb">
+    <meta name="description" content="Samadhan Radar — a civic grievance operations prototype.">
+    <title>Samadhan Radar — Civic Operations</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="#" data-page="overview" aria-label="Samadhan Radar home">
+          <span class="brand-mark"><span></span><span></span><span></span></span>
+          <span class="brand-copy"><strong>samadhan</strong><small>RADAR</small></span>
+        </a>
+
+        <div class="workspace-label">WORKSPACE</div>
+        <nav class="primary-nav" aria-label="Main navigation">
+          <button class="nav-item active" data-page="overview"><span class="nav-icon">⌂</span><span>Overview</span></button>
+          <button class="nav-item" data-page="complaints"><span class="nav-icon">▤</span><span>Complaints</span><span class="nav-count">128</span></button>
+          <button class="nav-item" data-page="risk"><span class="nav-icon">◉</span><span>SLA predictions</span><span class="nav-dot"></span></button>
+          <button class="nav-item" data-page="hotspots"><span class="nav-icon">⌖</span><span>Hotspots & repeats</span></button>
+          <button class="nav-item" data-page="escalations"><span class="nav-icon">⇧</span><span>Escalations</span><span class="nav-count alert-count">7</span></button>
+          <button class="nav-item" data-page="capacity"><span class="nav-icon">▥</span><span>Team capacity</span></button>
+          <button class="nav-item" data-page="assistant"><span class="nav-icon">✳</span><span>AI assistant</span><span class="nav-tag">BETA</span></button>
+        </nav>
+
+        <div class="workspace-label secondary-label">INSIGHTS</div>
+        <nav class="primary-nav" aria-label="Insights navigation">
+          <button class="nav-item" data-page="leadership"><span class="nav-icon">▧</span><span>Leadership view</span></button>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <div class="pilot-card">
+            <div class="pilot-icon">✦</div>
+            <div><strong>Prototype workspace</strong><p>All figures are simulated</p></div>
+          </div>
+          <button class="profile-button">
+            <span class="avatar avatar-sidebar">AS</span>
+            <span class="profile-copy"><strong>Ananya S.</strong><small>Ward officer · Ward 12</small></span>
+            <span class="profile-more">···</span>
+          </button>
+        </div>
+      </aside>
+
+      <main class="main-shell">
+        <header class="topbar">
+          <div class="mobile-brand">
+            <button class="icon-button mobile-menu" id="menuToggle" aria-label="Open navigation">☰</button>
+            <span class="brand-mark small-mark"><span></span><span></span><span></span></span>
+            <strong>samadhan</strong>
+          </div>
+          <div class="breadcrumb"><span>Workspace</span><span class="crumb-separator">/</span><strong id="pageName">Overview</strong></div>
+          <div class="topbar-actions">
+            <label class="search-box">
+              <span class="search-icon">⌕</span>
+              <input id="globalSearch" type="search" placeholder="Search complaints..." aria-label="Search complaints">
+              <kbd>⌘ K</kbd>
+            </label>
+            <button class="icon-button notification-button" aria-label="Notifications" data-action="notifications"><span>♧</span><i></i></button>
+            <span class="topbar-divider"></span>
+            <button class="avatar top-avatar" aria-label="Account">AS</button>
+          </div>
+        </header>
+
+        <div class="demo-strip"><span class="demo-pulse"></span> DEMO MODE <span class="demo-divider">·</span> Simulated data and interactions <span class="demo-strip-right">Bhubaneswar <span>⌄</span></span></div>
+        <section id="pageContent" class="page-content" aria-live="polite"></section>
+      </main>
+    </div>
+
+    <div id="modalRoot"></div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
